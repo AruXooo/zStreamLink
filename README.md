@@ -68,7 +68,4 @@ Dla osób zaawansowanych, wtyczka udostępnia również endpoint GET /commands. 
 
 W ramach przykładu udostępniam gotowy interfejs graficzny do uruchomienia w przeglądarce, oraz skrypt do Streamlabs Chatbot w Pythonie do korzystania z pluginu. UWAGA! Skrypt chatbota do działania wymaga Pythona w wersji 2.7 (do pobrania z internetu). Zarówno skrypt, jak i panel HTML łączą się z pluginem i same pobierają aktualną listę komend. Skrypt chatbota ma swoje ustawienia w których można między innymi zmienić ilość punktów wymaganych do wpisania komendy.
 
-Link do panelu przeglądarkowego -
-Link do skryptu Streamlabs Chatbot -
-
 Miłej zabawy.
