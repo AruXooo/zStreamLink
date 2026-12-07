@@ -68,7 +68,7 @@ night – Zmienia porę dnia na północ (00:00).
 rain – Wywołuje deszcz.
 
 **Komunikacja HTML / Web**
-Dla osób zaawansowanych, wtyczka udostępnia również endpoint GET /commands. Odpytanie tego adresu zwraca pełną listę komend w formacie JSON wraz ze zlokalizowanymi nazwami, stylami wizualnymi i polami na parametry (przydatne, jeśli chcesz stworzyć własny interfejs graficzny w przeglądarce do zarządzania grą).
+Dla osób zaawansowanych, wtyczka udostępnia również endpoint GET **/commands**. Odpytanie tego adresu zwraca pełną listę komend w formacie JSON wraz ze zlokalizowanymi nazwami, stylami wizualnymi i polami na parametry (przydatne, jeśli chcesz stworzyć własny interfejs graficzny w przeglądarce do zarządzania grą).
 
 W ramach przykładu udostępniam gotowy interfejs graficzny do uruchomienia w przeglądarce, oraz skrypt do Streamlabs Chatbot w Pythonie do korzystania z pluginu. UWAGA! Skrypt chatbota do działania wymaga Pythona w wersji 2.7 (do pobrania z internetu). Zarówno skrypt, jak i panel HTML łączą się z pluginem i same pobierają aktualną listę komend. Skrypt chatbota ma swoje ustawienia w których można między innymi zmienić ilość punktów wymaganych do wpisania komendy.
 
