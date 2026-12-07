@@ -6,6 +6,7 @@ zStreamLink to wtyczka (plugin) oparta na Union SDK do gier Gothic 1 oraz Gothic
 Wtyczka tworzy w tle lokalny serwer HTTP (domyślnie na porcie 8080), który nasłuchuje komend. Aby połączyć wtyczkę z czatem, należy użyć zewnętrznego bota (np. Streamlabs Chatbot, Mix It Up lub własnych skryptów), który będzie wysyłał żądania POST z komendami pod adres
 [http://127.0.0.1:8080](http://127.0.0.1:8080)
 .
+
 **Konfiguracja (Plik Gothic.ini)**
 Po pierwszym uruchomieniu gry z zainstalowaną wtyczką, w Twoim pliku Gothic.ini (w folderze System gry) pojawi się nowa sekcja [ZSTREAMLINK]. Możesz dostosować jej parametry do własnych potrzeb:
 
@@ -21,6 +22,7 @@ AllyLifetimeSeconds (Domyślnie: 60) – Czas życia przyzwanego sojusznika (w s
 Widzowie mają do dyspozycji szeroki wachlarz akcji. Wymagają one jedynie przesłania odpowiedniego słowa kluczowego do wtyczki (oraz opcjonalnego parametru, jak nick czy ilość).
 
 ****🟢 Wsparcie i Pomoc****
+
 heal – Natychmiastowo leczy Bezimiennego.
 
 gold <ilość> – Dodaje do ekwipunku określoną ilość waluty (Złoto w G2, Bryłki Rudy w G1).
@@ -28,6 +30,7 @@ gold <ilość> – Dodaje do ekwipunku określoną ilość waluty (Złoto w G2, 
 ally <nick> – Przyzywa przyjaznego szkieleta, który będzie podążał za graczem i atakował jego wrogów przez określony w ustawieniach czas. Szkielet otrzymuje nick widza.
 
 **🔴 Utrudnienia i Trollowanie**
+
 damage – Odbiera graczowi 50% jego maksymalnego zdrowia.
 
 disarm – Zmusza gracza do schowania broni.
@@ -43,6 +46,7 @@ mud – Przyzywa Wrzoda, który atakuje gracza.
 clone <nick> – Tworzy Klona gracza. Klon kopiuje obecne statystyki (HP, siłę, zręczność, skille), zakłada ten sam pancerz i broń, a następnie rzuca się na gracza.
 
 **🟡 Efekty Specjalne i Manipulacja Grą**
+
 teleport – Teleportuje gracza do całkowicie losowego punktu na mapie.
 
 transform – Przemienia gracza w losową bestię na 20 sekund. W tym czasie sterujesz potworem. Jeśli potwór zginie, gracz bezpiecznie wraca do ludzkiej formy.
